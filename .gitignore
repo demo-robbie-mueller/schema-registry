@@ -1,0 +1,7 @@
+# files
+*.pyc
+*.sqlite3
+
+# directories
+media
+staticfiles
